@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, useCallback } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import './App.css';
 import allieImg from './images/allie.jpg';
 import alanImg from './images/alan.jpg';
